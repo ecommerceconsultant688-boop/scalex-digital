@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Services</title></head>
+<body style="font-family:Arial">
+
+<h1>Our Services</h1>
+
+<ul>
+  <li>SEO</li>
+  <li>Google Ads</li>
+  <li>Social Media Marketing</li>
+  <li>Website Development</li>
+  <li>Local SEO</li>
+</ul>
+
+<a href="index.html">Back Home</a>
+
+</body>
+</html>
